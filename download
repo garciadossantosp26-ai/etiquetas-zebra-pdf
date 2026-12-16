@@ -1,0 +1,12 @@
+# PDFs reais de etiquetas têm dados de clientes: nunca suba esses arquivos
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
